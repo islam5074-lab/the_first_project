@@ -1,0 +1,119 @@
+/*  Fancy Centered Navigation Bar */
+header {
+  text-align: center;
+  padding: 25px 0;
+  background: linear-gradient(90deg, #bb00e0, #8e2de2);
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 40px;
+  padding: 10px 25px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* 🎨 Links styling */
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.05rem;
+  margin: 0 18px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* ✨ Colorful hover underline animation */
+nav a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 3px;
+  bottom: -6px;
+  left: 0;
+  background: linear-gradient(90deg, #ffcc70, #ff758c);
+  border-radius: 3px;
+  transition: width 0.4s ease;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+nav a:hover {
+  color: #ffcc70;
+  text-shadow: 0 0 10px #ffcc70;
+  transform: translateY(-2px);
+}
+
+/* 🌀 Little animation when hovering the nav */
+nav:hover {
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.25);
+  transition: box-shadow 0.5s ease;
+}
+
+/* 📱 Responsive (smaller screens) */
+@media (max-width: 600px) {
+  nav a {
+    display: block;
+    margin: 10px 0;
+  }
+  nav {
+    padding: 15px;
+  }
+}
+
+/*  Fancy Centered Colorful Table */
+table {
+  margin: 40px auto; /* centers the table */
+  width: 80%;
+  border-collapse: collapse;
+  background: linear-gradient(135deg, #8e2de2, #4a00e0);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  color: #fff;
+  animation: fadeIn 0.8s ease;
+}
+
+th, td {
+  padding: 16px 20px;
+  text-align: left;
+  font-size: 1rem;
+}
+
+th {
+  background: rgba(255, 255, 255, 0.15);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #ffeb70;
+}
+
+td {
+  background: rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+tr:hover td {
+  background: rgba(255, 255, 255, 0.1);
+  transition: background 0.3s ease;
+}
+
+/* ✨ Add glowing border around table on hover */
+table:hover {
+  box-shadow: 0 0 25px rgba(255, 204, 112, 0.6);
+  transition: box-shadow 0.4s ease;
+}
+
+/* 🌀 Smooth fade-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
